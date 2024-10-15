@@ -1,12 +1,13 @@
 # Encender el Robot
 
-El primer paso para encender a Donatello es conectar la llave:
+<img src="https://github.com/user-attachments/assets/cf9b965f-37e7-42a4-9037-5b9689da3bdd" alt="Descripción de la imagen" width="500"/>
 
-<img src="https://github.com/user-attachments/assets/21756c8c-0600-4bc5-852f-c3f230bec9d6" alt="Descripción de la imagen" width="500"/>
+El primer paso para encender a Donatello es conectar la llave:
 
 <img src="https://github.com/user-attachments/assets/a7bbeeb7-c8cd-43f1-b566-a07d6fece120" alt="Descripción de la imagen" width="500"/>
 
-<img src="https://github.com/user-attachments/assets/cf9b965f-37e7-42a4-9037-5b9689da3bdd" alt="Descripción de la imagen" width="500"/>
+<img src="https://github.com/user-attachments/assets/21756c8c-0600-4bc5-852f-c3f230bec9d6" alt="Descripción de la imagen" width="500"/>
+
 
 # Conexión
 
@@ -52,6 +53,21 @@ Pulsamos el botón de RUN
 
 ![WIKI_11](https://github.com/user-attachments/assets/08633557-b9c5-46e8-867b-2ad394e20d74)
 
+# CONTROL MANUAL
+
+Para controlar a Donatello se usa un mando de Xbox.
 
 <img src="https://github.com/user-attachments/assets/936f5a1b-c751-4401-8a98-6d0fbc2cf615" alt="Imagen Xbox" width="600"/>
+
+* Encender mando - Botón central X
+
+* Activar movimiento - Botón con 3 rayas
+
+* Adelante/Atrás - Joystick izquierdo
+
+* Izquierda/Derecha - Joystick derecho
+
+* Rotar sobre sí mismo - L2/R2
+
+* Detener robot -  L1 y R1 a la vez
 
