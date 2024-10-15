@@ -32,8 +32,24 @@ Nos conectamos con el Nuc1 del robot.
 
 <img src="https://github.com/user-attachments/assets/7a95b15f-db8f-40a2-bb53-04a7b2446e80" alt="Descripción de la imagen" width="500"/>
 
+# Lanzar MATLAB/SIMULINK
+
 Una vez dentro, abrimos *Matlab R2023b*.
 
 <img src="https://github.com/user-attachments/assets/0777f302-3917-4c04-899c-4edaabc042a4" alt="Descripción de la imagen" width="500"/>
 
-# Lanzar MATLAB/SIMULINK
+Abrimos el proyecto.
+
+![WIKI_8](https://github.com/user-attachments/assets/2eee6b43-18ea-4606-b740-fa62bc81455a)
+
+Abrimos el archivo de Simulink *Control_Pc.slx*.
+
+![WIKI_9](https://github.com/user-attachments/assets/b9340a28-5dcd-438b-aedb-b429b6e0c2f8)
+
+![WIKI_10](https://github.com/user-attachments/assets/e16d0deb-e075-4296-ae6a-436ad2994e7e)
+
+Pulsamos el botón de RUN
+
+![WIKI_11](https://github.com/user-attachments/assets/08633557-b9c5-46e8-867b-2ad394e20d74)
+
+
