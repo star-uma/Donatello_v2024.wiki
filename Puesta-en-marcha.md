@@ -10,4 +10,15 @@ El primer paso para encender a Donatello es conectar la llave:
 
 # Conexión
 
+![WIKI_1](https://github.com/user-attachments/assets/8fb9b068-933e-4a36-995a-49b28bfcc90b)
+
+![WIKI_2](https://github.com/user-attachments/assets/9eab3a61-fe05-4743-9113-1ecc6bb902f4)
+
+![WIKI_3](https://github.com/user-attachments/assets/2a7d00ef-d7a8-4364-9030-f273463ced57)
+
+![WIKI_4](https://github.com/user-attachments/assets/3df5fb7f-9007-4ee2-8263-213b3b228361)
+
+![WIKI_5](https://github.com/user-attachments/assets/29f5338b-8840-4c8f-9bc9-a0c4760b08dc)
+
+
 # Lanzar MATLAB/SIMULINK
