@@ -52,5 +52,5 @@ Pulsamos el botón de RUN
 
 ![WIKI_11](https://github.com/user-attachments/assets/08633557-b9c5-46e8-867b-2ad394e20d74)
 
-![xbox](https://github.com/user-attachments/assets/69e925e8-2d7e-4a97-97ad-345d06850bea)
+<img src="https://github.com/user-attachments/assets/69e925e8-2d7e-4a97-97ad-345d06850bea" alt="Imagen rotada" width="300"/>
 
