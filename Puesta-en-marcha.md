@@ -39,7 +39,7 @@ Una vez dentro, abrimos *Matlab R2023b*.
 
 <img src="https://github.com/user-attachments/assets/0777f302-3917-4c04-899c-4edaabc042a4" alt="Descripción de la imagen" width="500"/>
 
-Abrimos el proyecto.
+Abrimos el proyecto haciendo doble clic en el archivo *C:\Users\Nuc1\MATLAB\Projects\Donatello_v2024\Vehiculo_Rescate.prj*.
 
 ![WIKI_8](https://github.com/user-attachments/assets/2eee6b43-18ea-4606-b740-fa62bc81455a)
 
@@ -71,3 +71,11 @@ Para controlar a Donatello se usa un mando de Xbox.
 
 * Detener robot -  L1 y R1 a la vez
 
+
+---
+
+
+En el proyecto hay dos archivos importantes:
+
+* Control_Pc/Control_Pc.slx: este programa se ejecuta en el NUC, y es el que recibe los datos del mando y se comunica con el Arduino. Para ejecutarlo, arriba en la pestaña de *Simulation*, pulsar el botón *Run*.
+* Control_Vehiculo/Control_Vehiculo_new_MCI_MCD.slx: este programa se carga en el Arduino, y es el que controla el movimiento del robot. Para cargar el programa en el Arduino, arriba en la pestaña de *Hardware*, pulsar el botón *Build, Deploy & Start*. Esto solamente hace falta hacerlo la primera vez que se pone en marcha el robot, o cuando se cambia el programa. 
