@@ -15,7 +15,11 @@ Vamos a los ajustes del ordenador, al apartado de *Red e Internet*.
 
 <img src="https://github.com/user-attachments/assets/8fb9b068-933e-4a36-995a-49b28bfcc90b" alt="Descripción de la imagen" width="500"/>
 
-Activamos la *Zona con cobertura inalámbrica móvil*.
+Necesitamos que el portátil y el NUC estén en la misma red. Tenemos dos alternativas:
+* Convertir el portátil en un punto de acceso: este será el método utilizado cuando se lleve el robot a eventos fuera del taller.
+* Conectar el portátil y el NUC a Roborescue_5G: es la red del taller.
+
+Para el primer método hay que activar la *Zona con cobertura inalámbrica móvil*.
 
 <img src="https://github.com/user-attachments/assets/9eab3a61-fe05-4743-9113-1ecc6bb902f4" alt="Descripción de la imagen" width="500"/>
 
@@ -23,11 +27,11 @@ Esperamos a que se conecte el dispositivo *Nuc1*.
 
 <img src="https://github.com/user-attachments/assets/2a7d00ef-d7a8-4364-9030-f273463ced57" alt="Descripción de la imagen" width="500"/>
 
-Abrimos la aplicación *Escritorio remoto*.
+Una vez estén el portátil y el NUC conectados, abrimos la aplicación *Escritorio remoto*.
 
 <img src="https://github.com/user-attachments/assets/3df5fb7f-9007-4ee2-8263-213b3b228361" alt="Descripción de la imagen" width="500"/>
 
-Nos conectamos con el Nuc1 del robot.
+Entramos al Nuc1 del robot.
 
 <img src="https://github.com/user-attachments/assets/29f5338b-8840-4c8f-9bc9-a0c4760b08dc" alt="Descripción de la imagen" width="500"/>
 
